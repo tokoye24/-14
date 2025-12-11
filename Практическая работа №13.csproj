@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>Практическая_работа__13</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="icon\152937.png" />
+    <None Remove="icon\493258.png" />
+    <None Remove="icon\windows_120076.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="icon\152937.png" />
+    <Resource Include="icon\493258.png" />
+    <Resource Include="icon\windows_120076.png" />
+  </ItemGroup>
+
+</Project>

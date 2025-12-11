@@ -1,0 +1,26 @@
+﻿<Window x:Class="Практическая_работа__13.Settings"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Практическая_работа__13"
+        mc:Ignorable="d"
+        Title="Settings" Height="250" Width="600" Activated="Window_Activated">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Label Content="Кол-во столбцов" VerticalAlignment="Bottom" HorizontalAlignment="Center"/>
+        <TextBox x:Name="tb_Column" Grid.Row="1" Height="50" Width="200" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+        <Label Content="Кол-во строк" Grid.Row="2" VerticalAlignment="Bottom" HorizontalAlignment="Center"/>
+        <TextBox x:Name="tb_Row" Grid.Row="3" Height="50" Width="200" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+        <Button Click="Set_click" Height="50" Width="200" Content="Задать размеры" Grid.Column="1" Grid.Row="1" Grid.RowSpan="2" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+    </Grid>
+</Window>
